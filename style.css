@@ -1,0 +1,34 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  transition: 0.4s;
+}
+
+.hero {
+  padding: 80px;
+  background: #222;
+  color: white;
+}
+
+.movie-card {
+  margin-bottom: 20px;
+}
+
+.dark {
+  background: #111;
+  color: white;
+}
+
+.dark .card {
+  background: #1e1e1e;
+  color: white;
+}
+
+.card img {
+  height: 300px;
+  object-fit: cover;
+}
+
+footer {
+  margin-top: 40px;
+}
